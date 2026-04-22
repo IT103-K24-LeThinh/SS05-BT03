@@ -1,4 +1,4 @@
-package com.restaurant.bai2.model;
+package com.restaurant.bai3.model;
 
 public class Dish {
     private String id;
